@@ -29,8 +29,3 @@
 | [**EcoWay**](https://github.com/mateusnchaves/EcoWay) | Planejador de rotas para carros elétricos com sugestão de pontos de recarga. | Flask · SQLite · Leaflet |
 | [**Portfolio**](https://github.com/mateusnchaves/Portfolio) | Portfólio pessoal com efeitos 3D e WebGL, feito sem frameworks. | HTML · CSS · JavaScript |
 
-### Estatísticas
-
-<p>
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mateusnchaves&layout=compact&hide_border=true&theme=github_dark&locale=pt-br" />
-</p>
